@@ -1,7 +1,7 @@
 * Download the Server and xpi add-on from the release page.
 
 ### Firefox
-* Go to *Add-ons Manager*.
+* Go to `Add-ons Manager`.
 * Click the gear button and select `Install Add-on From File`.
 * Select the downloaded xpi and allow it when prompted.
 
